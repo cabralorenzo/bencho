@@ -1,9 +1,10 @@
 # Blocks
 
-43 free blocks. Each folder holds the component, its stylesheet and a README with its props.
+44 free blocks. Each folder holds the component, its stylesheet and a README with its props.
 
 | Block | Folder | Packages |
 | --- | --- | --- |
+| [Budget donut](budget-donut) | `budget-donut/BudgetDonut.tsx` | `framer-motion` |
 | [Huddle](huddle) | `huddle/Huddle.tsx` | `@outpacelabs/avatars` `@phosphor-icons/react` `framer-motion` |
 | [Card swap](card-swap) | `card-swap/CardSwap.tsx` | — |
 | [Asset swap](asset-swap) | `asset-swap/Swap.tsx` | `framer-motion` `lucide-react` |

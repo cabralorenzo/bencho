@@ -2,6 +2,8 @@ import { StrictMode, useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import "../tokens.css";
 import "./playground.css";
+import { BudgetDonut as B_budget_donut } from "../blocks/budget-donut/BudgetDonut";
+import "../blocks/budget-donut/BudgetDonut.css";
 import { Huddle as B_huddle } from "../blocks/huddle/Huddle";
 import "../blocks/huddle/Huddle.css";
 import { CardSwap as B_card_swap } from "../blocks/card-swap/CardSwap";
@@ -91,6 +93,7 @@ import "../blocks/liq-create/Create.css";
 import { play, SOUND_NAMES } from "../sounds/sounds";
 
 const BLOCKS = [
+  { id: "budget-donut", title: "Budget donut", el: <B_budget_donut /> },
   { id: "huddle", title: "Huddle", el: <B_huddle /> },
   { id: "card-swap", title: "Card swap", el: <B_card_swap /> },
   { id: "asset-swap", title: "Asset swap", el: <B_asset_swap /> },

@@ -1,0 +1,109 @@
+/* ══ Budget donut ══════════════════════════════════════════
+   A solid ring seen at an angle: tops in the category's colour, walls
+   the same colour walked toward black, so the light reads as from
+   above. A lifted slice keeps its colour; the rest step back to a
+   soft tint of theirs. Header and legend in the Skill's sizes */
+.bdg {
+  --on: var(--fill-on, var(--ink, #17181a));
+  --sl: var(--fill-slab, var(--card, #fff));
+  --mute: color-mix(in srgb, var(--on) 50%, var(--sl));
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--sl);
+  color: var(--on);
+  font-family: var(--font-ui);
+  letter-spacing: 0;}
+
+.bdg[data-stroke="on"], [data-stroke="on"] .bdg { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--on) 10%, var(--sl)); }
+
+.bdg-head { display: flex; align-items: flex-start; justify-content: space-between; height: 24px; }
+
+.bdg-title { margin: 0; font-size: 16px; line-height: 24px; font-weight: 500; letter-spacing: 0.005em; }
+
+.bdg-seg { display: inline-flex; flex: none; height: 32px; padding: 2px; gap: 2px; box-sizing: border-box; border-radius: 9px; background: color-mix(in srgb, var(--on) 4%, var(--sl)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--on) 9%, var(--sl)); }
+
+/* bencho-ok: the skill's numbers, as Ring chart */
+.bdg-seg-opt { position: relative; min-width: 44px; padding: 0 12px; border: 0; border-radius: 7px; background: none; color: var(--mute); font: inherit; font-size: 13px; font-weight: 500; cursor: pointer; transition: color 160ms ease, scale 160ms ease; }
+
+/* bencho-ok */
+.bdg-seg-opt[aria-checked="true"] { color: var(--on); }
+
+.bdg-seg-opt:active { scale: 0.96; }
+
+.bdg-seg-opt:focus-visible { outline: 2px solid var(--signal, #2231dd); outline-offset: 2px; }
+
+.bdg-seg-thumb { position: absolute; inset: 0; border-radius: inherit; background: var(--sl); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--on) 9%, var(--sl)), 0 1px 2px rgba(0, 0, 0, 0.035); }
+
+/* bencho-ok: the skill's resting lift */
+.bdg-seg-text { position: relative; }
+
+.bdg-plot { position: relative; margin-top: 24px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+
+.bdg-plot svg { display: block; overflow: visible; }
+
+/* a wall is a deeper step of the slice's own colour */
+.bdg-top, .bdg-wall { transition: fill 260ms ease; }
+
+.bdg-top { fill: var(--c); }
+
+.bdg-wall { fill: color-mix(in oklab, var(--c) 78%, #000); }
+
+/* with one picked, the rest go to a single grey, none of their own colour */
+.bdg-top[data-dim] { fill: color-mix(in srgb, var(--on) 10%, var(--sl)); }
+
+.bdg-wall[data-dim] { fill: color-mix(in srgb, var(--on) 20%, var(--sl)); }
+
+[data-fill="dark"] .bdg-top[data-dim] { fill: color-mix(in srgb, var(--on) 22%, var(--sl)); }
+
+[data-fill="dark"] .bdg-wall[data-dim] { fill: color-mix(in srgb, var(--on) 13%, var(--sl)); }
+
+.bdg-mid { position: absolute; left: 0; right: 0; display: flex; flex-direction: column; align-items: center; translate: 0 -50%; pointer-events: none; }
+
+.bdg-fig { font-size: 30px; line-height: 36px; font-weight: 500; letter-spacing: 0; font-variant-numeric: proportional-nums; }
+
+.bdg-roll { display: inline-flex; }
+
+.bdg-wheel { position: relative; display: inline-block; height: 1.15em; overflow: hidden; }
+
+.bdg-digit { display: block; line-height: 1.15em; }
+
+.bdg-keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 2px; margin-top: 20px; }
+
+.bdg-key { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 8px; border: 0; border-radius: 999px; background: none; color: var(--on); font: inherit; font-size: 12px; cursor: pointer; transition: color 150ms ease, background 150ms ease, scale 160ms ease; }
+
+@media (hover: hover) and (pointer: fine) {
+  .bdg-key:hover { background: color-mix(in srgb, var(--on) 5%, var(--sl)); }
+}
+
+.bdg-key:active { scale: 0.96; }
+
+.bdg-key:focus-visible { outline: 2px solid color-mix(in srgb, var(--on) 72%, var(--sl)); outline-offset: 2px; }
+
+.bdg-key[aria-checked="true"] { background: color-mix(in srgb, var(--on) 6%, var(--sl)); }
+
+.bdg-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--c); transition: background 260ms ease; }
+
+.bdg-key-pct { color: var(--mute); font-variant-numeric: tabular-nums; }
+
+.bdg-key[data-dim] { color: var(--mute); }
+
+.bdg-key[data-dim] .bdg-dot { background: color-mix(in srgb, var(--on) 20%, var(--sl)); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bdg-plot path, .bdg-dot, .bdg-key { transition-duration: 1ms; }
+}
+
+/* ══ The December blocks on a dark fill ═════════════════════
+   The same percentages of ink are fainter on near black than on white,
+   so dark takes its own: words at 70 (7:1 or better), edges and wells
+   about double, and whatever is selected is LIGHTER than its track. */
+[data-fill="dark"] :is(.dth, .rgc, .wsr, .bdg, .bdc, .wkp, .krv) {
+  --mute: color-mix(in srgb, var(--on) 70%, var(--sl));
+  --signal: #9aa8ff; /* bencho-ok: the focus ring, light enough to see here */}
+
+[data-fill="dark"] :is(.rgc-seg, .bdc-seg, .bdg-seg, .dth-tabs) { background: color-mix(in srgb, var(--on) 10%, var(--sl)); }
+
+[data-fill="dark"] :is(.rgc-seg, .bdc-seg, .bdg-seg) { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--on) 16%, var(--sl)); }
+
+[data-fill="dark"] :is(.rgc-seg-thumb, .bdc-seg-thumb, .bdg-seg-thumb, .dth-thumb, .wkp-seg-thumb) { background: color-mix(in srgb, var(--on) 26%, var(--sl)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--on) 38%, var(--sl)); }

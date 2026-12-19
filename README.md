@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://bencho.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/brand-dark.png"><img src="assets/readme/brand.png" alt="bencho.dev" width="240"></picture></a></p>
 
-<p align="center">Interactive React blocks and interface sounds.<br><strong>43 blocks and 30 sounds</strong>, free and MIT licensed.</p>
+<p align="center">Interactive React blocks and interface sounds.<br><strong>44 blocks and 30 sounds</strong>, free and MIT licensed.</p>
 
 <p align="center">
   <a href="https://bencho.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/readme/pill-blocks-dark.svg"><img src="assets/readme/pill-blocks.svg" alt="Blocks" height="34"></picture></a>
@@ -74,6 +74,7 @@ The playground puts every block and sound on one page.
 
 ### Press
 
+- **[Budget donut](blocks/budget-donut)** — A month's budget as a ring of soft slices. Tap one and it comes forward while the others step back, and the figure in the middle rolls to what it costs; switch from 3D to Flat and the whole ring sinks, turns once and stands up. [Try Budget donut live](https://bencho.dev/blocks/budget-donut)
 - **[Huddle](blocks/huddle)** — A voice room with two people in it. Join and your blue orb pops in while the others shuffle up, and a sound wave plays over whoever is talking. [Try Huddle live](https://bencho.dev/blocks/huddle)
 - **[Asset swap](blocks/asset-swap)** — Flip the arrow to reverse the swap; tap a coin to pick another. [Try Asset swap live](https://bencho.dev/blocks/asset-swap)
 - **[Like](blocks/like)** — Press the heart and it pops with a burst while the count rolls up a digit. [Try Like live](https://bencho.dev/blocks/like)
@@ -138,7 +139,7 @@ The playground puts every block and sound on one page.
 
 ## The rest of the bench
 
-This is a selection. [Bencho Pro](https://bencho.dev/pricing) opens all 180+ blocks and 180+ sounds, with full source code, downloads, an unlimited Bench to arrange them on, and the [Bencho MCP](https://bencho.dev/mcp) for Claude Code, Cursor and Codex. Everything added later comes with it.
+This is a selection. [Bencho Pro](https://bencho.dev/pricing) opens all 210+ blocks and 200+ sounds, with full source code, downloads, an unlimited Bench to arrange them on, and the [Bencho MCP](https://bencho.dev/mcp) for Claude Code, Cursor and Codex. Everything added later comes with it.
 
 ## Licence
 
