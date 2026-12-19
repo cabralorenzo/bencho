@@ -34,6 +34,10 @@ Every prop is optional and defaults to what the block ships with on bencho.dev.
 | `auto` | Auto | `false` | `true` / `false` | swap by itself every few seconds |
 | `every` | Every | `4` | 2–8 s | seconds between swaps, with Auto on |
 
+## Pictures
+
+The photographs on bencho.dev are licensed to the site and do not travel, so `PICTURE_MOUNT`, `PICTURE_FLOWER`, `PICTURE_SCRATCH_MOUNTAIN`, `PICTURE_BUTTERFLY` at the top of `CardSwap.tsx` hold drawn grey placeholders. Point them at your own images.
+
 ## Tokens it reads
 
 `--fill-on` `--fill-slab` `--t` — all defined in [`tokens.css`](../../tokens.css). Map them to your own theme if you have one.

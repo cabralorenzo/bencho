@@ -63,7 +63,9 @@ const stillness = () =>
 
 /* the player's own sleeve: the mountain the code reveal uses, not
    the shared COVER the island, pop-out and scratch card draw */
-const COVER = "/lab/mount.jpg";
+/* A drawn placeholder: Bencho's photographs are licensed to
+   the site and do not travel. Point this at your own. */
+const COVER = "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%0A%3Cdefs%3E%3ClinearGradient%20id%3D%22s%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22rgb%28224%2C224%2C226%29%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22rgb%28170%2C170%2C172%29%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23s%29%22%2F%3E%0A%3Ccircle%20cx%3D%22398%22%20cy%3D%22196%22%20r%3D%2272%22%20fill%3D%22rgb%28246%2C246%2C248%29%22%2F%3E%0A%3Cpath%20d%3D%22M0%2C800%20L0%2C424.2%20L100%2C454.8%20L200%2C501.4%20L300%2C482.8%20L400%2C431.4%20L500%2C436.9%20L600%2C489.7%20L700%2C497.7%20L800%2C446.9%20L800%2C800%20Z%22%20fill%3D%22rgb%28165%2C165%2C167%29%22%2F%3E%0A%3Cpath%20d%3D%22M0%2C800%20L0%2C583.1%20L100%2C606.5%20L200%2C599.6%20L300%2C569.2%20L400%2C545.6%20L500%2C552.2%20L600%2C582.4%20L700%2C606.3%20L800%2C600.1%20L800%2C800%20Z%22%20fill%3D%22rgb%28113%2C113%2C115%29%22%2F%3E%0A%3Cpath%20d%3D%22M0%2C800%20L0%2C693.1%20L100%2C672.7%20L200%2C664.0%20L300%2C673.8%20L400%2C694.5%20L500%2C710.2%20L600%2C708.8%20L700%2C691.5%20L800%2C671.4%20L800%2C800%20Z%22%20fill%3D%22rgb%2887%2C87%2C89%29%22%2F%3E%0A%3C%2Fsvg%3E";
 
 /* ══ Sound ════════════════════════════════════════════════
    A now-playing pill that opens into a player.

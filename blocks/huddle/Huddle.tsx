@@ -3,6 +3,11 @@ import { GradientAvatar } from "@outpacelabs/avatars";
 import { DotsThree, Microphone, MicrophoneSlash } from "@phosphor-icons/react";
 import { AnimatePresence, motion } from "framer-motion";
 
+/* A drawn placeholder: Bencho's photographs are licensed to
+   the site and do not travel. Point this at your own. */
+const PICTURE_FOUR = "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2096%2096%22%20width%3D%2296%22%20height%3D%2296%22%3E%3Crect%20width%3D%2296%22%20height%3D%2296%22%20fill%3D%22rgb%28207%2C207%2C209%29%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2261%22%20text-anchor%3D%22middle%22%20font-family%3D%22Inter%2C%20Helvetica%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2240%22%20font-weight%3D%22500%22%20fill%3D%22%23fff%22%3EI%3C%2Ftext%3E%3C%2Fsvg%3E";
+const PICTURE_ONE = "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2096%2096%22%20width%3D%2296%22%20height%3D%2296%22%3E%3Crect%20width%3D%2296%22%20height%3D%2296%22%20fill%3D%22rgb%28184%2C184%2C186%29%22%2F%3E%3Ctext%20x%3D%2248%22%20y%3D%2261%22%20text-anchor%3D%22middle%22%20font-family%3D%22Inter%2C%20Helvetica%2C%20Arial%2C%20sans-serif%22%20font-size%3D%2240%22%20font-weight%3D%22500%22%20fill%3D%22%23fff%22%3ET%3C%2Ftext%3E%3C%2Fsvg%3E";
+
 /* ══ Huddle ════════════════════════════════════════════════
    A voice room with two people in it. Join and your orb pops in
    beside theirs, the others shuffle up to make room, and a sound
@@ -49,8 +54,8 @@ function hsl(h: number, s: number, l: number): string {
    same files public/crowd serves there); you join as a peach orb
    (2026-11-21) */
 const ROOM = [
-  { name: "Ines", face: "/crowd/four.jpg" },
-  { name: "Tom", face: "/crowd/one.jpg" },
+  { name: "Ines", face: PICTURE_FOUR },
+  { name: "Tom", face: PICTURE_ONE },
 ];
 const YOU = { name: "You", face: "" };
 const ME = ROOM.length;   // your index in the row once you are in

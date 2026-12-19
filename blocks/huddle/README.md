@@ -27,6 +27,10 @@ export default function Demo() {
 }
 ```
 
+## Pictures
+
+The photographs on bencho.dev are licensed to the site and do not travel, so `PICTURE_FOUR`, `PICTURE_ONE` at the top of `Huddle.tsx` hold drawn grey placeholders. Point them at your own images.
+
 ## Tokens it reads
 
 `--card` `--fill-on` `--fill-slab` `--font-ui` `--ink` `--pane-edge` `--signal` — all defined in [`tokens.css`](../../tokens.css). Map them to your own theme if you have one.

@@ -36,6 +36,10 @@ Every prop is optional and defaults to what the block ships with on bencho.dev.
 | `corner` | Corner | `16` | 0–36 | the sleeve, and the box around it |
 | `morph` | Morph | `50` | 0–100 | how quickly it opens |
 
+## Pictures
+
+The photographs on bencho.dev are licensed to the site and do not travel, so `COVER` at the top of `Sound.tsx` holds drawn grey placeholders. Point it at your own images.
+
 ## Tokens it reads
 
 `--card` `--fill-on` `--fill-slab` `--font-ui` `--ink-3` `--ink-4` `--ink-5` `--ink-rgb` `--on-ink` `--on-slab` `--pane` `--pane-edge` `--slab` `--surface-2` `--surface-3` — all defined in [`tokens.css`](../../tokens.css). Map them to your own theme if you have one.
